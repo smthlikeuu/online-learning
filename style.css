@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a2e);
+    color: #e0e0e0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: rgba(20,20,20,0.7);
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    margin-left: 15px;
+    color: #aaa;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.active {
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+.section {
+    display: none;
+    padding: 30px;
+}
+
+.show {
+    display: block;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+button {
+    padding: 10px;
+    background: linear-gradient(45deg, #6a5cff, #00d4ff);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.grid {
+    display: flex;
+    gap: 15px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.fade {
+    animation: fade 0.4s;
+}
+
+@keyframes fade {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+#progress {
+    margin-top: 10px;
+    height: 10px;
+    background: #333;
+}
+
+footer {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: #777;
+}

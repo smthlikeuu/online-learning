@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Online Learning</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Online Learning</div>
+    <nav>
+        <a onclick="openPage('home', this)" class="active">Главная</a>
+        <a onclick="openPage('dashboard', this)">Dashboard</a>
+        <a onclick="openPage('courses', this)">Курсы</a>
+        <a onclick="openPage('lesson', this)">Урок</a>
+        <a onclick="openPage('profile', this)">Профиль</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div id="home" class="section show fade">
+    <div class="hero">
+        <h1>Добро пожаловать</h1>
+        <p id="welcome">Онлайн платформа обучения</p>
+        <button onclick="openPage('dashboard')">Перейти в Dashboard</button>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="section fade">
+    <h2>Dashboard</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Общий прогресс</h3>
+            <p id="totalProgress">0%</p>
+        </div>
+
+        <div class="card">
+            <h3>Уровень</h3>
+            <p id="level">Новичок</p>
+        </div>
+
+        <div class="card">
+            <h3>Пройдено уроков</h3>
+            <p id="lessonsDone">0</p>
+        </div>
+    </div>
+</div>
+
+<!-- COURSES -->
+<div id="courses" class="section fade">
+    <h2>Курсы</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Основы веб-разметки</p>
+            <button onclick="startLesson('html')">Начать</button>
+            <p>Прогресс: <span id="p-html">0</span>%</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Стилизация сайтов</p>
+            <button onclick="startLesson('css')">Начать</button>
+            <p>Прогресс: <span id="p-css">0</span>%</p>
+        </div>
+
+        <div class="card">
+            <h3>JS</h3>
+            <p>Интерактивность</p>
+            <button onclick="startLesson('js')">Начать</button>
+            <p>Прогресс: <span id="p-js">0</span>%</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- LESSON -->
+<div id="lesson" class="section fade">
+    <h2>Урок</h2>
+
+    <div class="card">
+        <p id="lessonText">Выберите курс</p>
+        <button onclick="completeLesson()">Завершить урок</button>
+    </div>
+</div>
+
+<!-- PROFILE -->
+<div id="profile" class="section fade">
+    <h2>Профиль</h2>
+
+    <div class="card">
+        <input id="nameInput" placeholder="Ваше имя">
+        <button onclick="saveName()">Сохранить</button>
+
+        <p>Имя: <span id="name"></span></p>
+        <p>Уровень: <span id="level2"></span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
